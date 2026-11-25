@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-11T05:57:23.697Z",
+  "generated_at": "2026-11-25T08:55:49.249Z",
   "items": {
     "problem:292": {
       "kind": "problem",
@@ -555,6 +555,19 @@
       "last_pushed_at": "2026-11-11T05:57:21.929Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1228": {
+      "kind": "problem",
+      "id": "1228",
+      "title": "Mean Squared Error from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1228",
+      "path": "problems/1228-mean-squared-error-from-scratch",
+      "first_solved_at": "2026-11-25T08:55:48.082Z",
+      "last_pushed_at": "2026-11-25T08:55:48.082Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
