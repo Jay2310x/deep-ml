@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 42 problems · 0 labs · 2 math
+**45** solved · 42 problems · 0 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -61,6 +61,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-08-26 | [solution](math/0009-matrix-basics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-08-26 | [solution](math/0030-ml-workflow-basics) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-02 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 
 ---
 
