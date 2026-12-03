@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:11:11.501Z",
+  "generated_at": "2026-12-03T05:02:28.373Z",
   "items": {
     "problem:292": {
       "kind": "problem",
@@ -605,6 +605,19 @@
       "path": "math/0681-communication-cost-of-sharding-along-an-axis",
       "first_solved_at": "2026-12-03T04:11:12.113Z",
       "last_pushed_at": "2026-12-03T04:11:12.113Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-03T05:02:28.741Z",
+      "last_pushed_at": "2026-12-03T05:02:28.741Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
