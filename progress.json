@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:38:45.554Z",
+  "generated_at": "2026-12-14T08:02:23.447Z",
   "items": {
     "problem:292": {
       "kind": "problem",
@@ -718,6 +718,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-14T07:38:45.752Z",
       "last_pushed_at": "2026-12-14T07:38:45.752Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-14T08:02:23.876Z",
+      "last_pushed_at": "2026-12-14T08:02:23.876Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
