@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 42 problems · 2 labs · 4 math · 7 intuition
+**56** solved · 42 problems · 2 labs · 5 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-14 | [solution](math/0001-derivatives-and-gradients) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-08-26 | [solution](math/0009-matrix-basics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-08-26 | [solution](math/0030-ml-workflow-basics) |
 | [Communication Cost of Sharding Along an Axis](https://www.deep-ml.com/math-problems/681) | medium | 2026-12-03 | [solution](math/0681-communication-cost-of-sharding-along-an-axis) |
