@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 43 problems · 2 labs · 5 math · 10 intuition
+**61** solved · 43 problems · 2 labs · 5 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-14 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-14 | [solution](intuition/match-score-match-score) |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-21 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-03 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-14 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
