@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:47:45.812Z",
+  "generated_at": "2026-12-23T11:34:57.885Z",
   "items": {
     "problem:292": {
       "kind": "problem",
@@ -820,6 +820,17 @@
       "last_pushed_at": "2026-12-22T09:47:45.231Z",
       "language": "python",
       "lines": 16
+    },
+    "math:133": {
+      "kind": "math",
+      "id": "133",
+      "title": "Attention as a Soft Dictionary Lookup",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/133",
+      "path": "math/0133-attention-as-a-soft-dictionary-lookup",
+      "first_solved_at": "2026-12-23T11:34:56.976Z",
+      "last_pushed_at": "2026-12-23T11:34:56.976Z"
     }
   }
 }
