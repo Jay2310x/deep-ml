@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:34:57.885Z",
+  "generated_at": "2026-12-27T15:02:34.701Z",
   "items": {
     "problem:292": {
       "kind": "problem",
@@ -831,6 +831,19 @@
       "path": "math/0133-attention-as-a-soft-dictionary-lookup",
       "first_solved_at": "2026-12-23T11:34:56.976Z",
       "last_pushed_at": "2026-12-23T11:34:56.976Z"
+    },
+    "intuition:how-confused": {
+      "kind": "intuition",
+      "id": "how-confused",
+      "title": "How confused is the model?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-confused",
+      "path": "intuition/how-confused-how-confused-is-the-model",
+      "first_solved_at": "2026-12-27T15:02:33.631Z",
+      "last_pushed_at": "2026-12-27T15:02:33.631Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
