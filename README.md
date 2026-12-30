@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 43 problems · 2 labs · 7 math · 14 intuition
+**67** solved · 43 problems · 3 labs · 7 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Tinygrad: Build a Complete Training Loop](https://www.deep-ml.com/labs/34) | easy | 2026-12-02 | [solution](labs/0034-tinygrad-build-a-complete-training-loop) |
 | [Design Your Own Optimizer (NumPy)](https://www.deep-ml.com/labs/8) | medium | 2026-12-14 | [solution](labs/0008-design-your-own-optimizer-numpy) |
+| [Tinygrad: Implement Your Own Gradient Descent Training Step](https://www.deep-ml.com/labs/33) | medium | 2026-12-30 | [solution](labs/0033-tinygrad-implement-your-own-gradient-descent-training-step) |
 
 ## Math
 
