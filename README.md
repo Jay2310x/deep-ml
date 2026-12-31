@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 43 problems · 3 labs · 7 math · 14 intuition
+**68** solved · 43 problems · 3 labs · 8 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-08-26 | [solution](math/0030-ml-workflow-basics) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-21 | [solution](math/0007-vector-operations) |
 | [Communication Cost of Sharding Along an Axis](https://www.deep-ml.com/math-problems/681) | medium | 2026-12-03 | [solution](math/0681-communication-cost-of-sharding-along-an-axis) |
+| [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-31 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Optical Flow: Brightness Constancy, the Aperture Problem and the Lucas-Kanade Equations](https://www.deep-ml.com/math-problems/575) | medium | 2026-12-11 | [solution](math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations) |
 
 ## Intuition
